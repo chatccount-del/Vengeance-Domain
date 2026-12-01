@@ -1,0 +1,129 @@
+{
+	"_meta": {
+		"sources": [
+			{
+				"json": "VengeanceDomain",
+				"abbreviation": "VGD",
+				"full": "Vengeance Domain",
+				"authors": ["Homebrew"],
+				"version": "1.0.0"
+			}
+		],
+		"dateAdded": 1790000000,
+		"dateLastModified": 1790000000
+	},
+	"subclass": [
+		{
+			"name": "Vengeance Domain",
+			"shortName": "Vengeance",
+			"source": "VengeanceDomain",
+			"className": "Cleric",
+			"classSource": "PHB",
+			"additionalSpells": [
+				{
+					"prepared": {
+						"1": ["inflict wounds", "hunter's mark"],
+						"3": ["enlarge/reduce", "spiritual weapon"],
+						"5": ["phantom steed", "fear"],
+						"7": ["locate creature", "phantasmal killer"],
+						"9": ["scrying", "flame strike"]
+					}
+				}
+			],
+			"subclassFeatures": [
+				"Bonus Proficiencies|Cleric|PHB|Vengeance|VengeanceDomain|1|VengeanceDomain",
+				"Vengeful Retaliation|Cleric|PHB|Vengeance|VengeanceDomain|1|VengeanceDomain",
+				"Channel Divinity: Instrument of Vengeance|Cleric|PHB|Vengeance|VengeanceDomain|2|VengeanceDomain",
+				"Fly Havoc|Cleric|PHB|Vengeance|VengeanceDomain|6|VengeanceDomain",
+				"Divine Strike|Cleric|PHB|Vengeance|VengeanceDomain|8|VengeanceDomain",
+				"At Any Cost|Cleric|PHB|Vengeance|VengeanceDomain|17|VengeanceDomain"
+			]
+		}
+	],
+	"subclassFeature": [
+		{
+			"name": "Bonus Proficiencies",
+			"source": "VengeanceDomain",
+			"className": "Cleric",
+			"classSource": "PHB",
+			"subclassShortName": "Vengeance",
+			"subclassSource": "VengeanceDomain",
+			"level": 1,
+			"entries": [
+				"When you choose this domain at 1st level, you gain proficiency with martial weapons and heavy armor."
+			]
+		},
+		{
+			"name": "Vengeful Retaliation",
+			"source": "VengeanceDomain",
+			"className": "Cleric",
+			"classSource": "PHB",
+			"subclassShortName": "Vengeance",
+			"subclassSource": "VengeanceDomain",
+			"level": 1,
+			"entries": [
+				"Your fervor lets you strike down those who have wronged you. When a creature within your melee range damages you, you can use your reaction to make one weapon attack against that creature.",
+				"You can use this feature a number of times equal to your Wisdom modifier (minimum of once). You regain all expended uses when you finish a long rest."
+			]
+		},
+		{
+			"name": "Channel Divinity: Instrument of Vengeance",
+			"source": "VengeanceDomain",
+			"className": "Cleric",
+			"classSource": "PHB",
+			"subclassShortName": "Vengeance",
+			"subclassSource": "VengeanceDomain",
+			"level": 2,
+			"entries": [
+				"You can use your Channel Divinity to call on your deity to grant a vengeful blessing to those who have been hurt.",
+				"When you see a friendly creature take damage from another creature, you can use your reaction and your Channel Divinity to bless your ally. For the next hour, the blessed creature gains the following benefits against the creature that damaged it:",
+				{
+					"type": "list",
+					"items": [
+						"It knows the location of that creature.",
+						"Its weapon attacks deal an extra 1d4 radiant damage.",
+						"Whenever that creature takes an action the blessed creature can see, the blessed creature can use its reaction to move up to half its speed toward it."
+					]
+				}
+			]
+		},
+		{
+			"name": "Fly Havoc",
+			"source": "VengeanceDomain",
+			"className": "Cleric",
+			"classSource": "PHB",
+			"subclassShortName": "Vengeance",
+			"subclassSource": "VengeanceDomain",
+			"level": 6,
+			"entries": [
+				"Your deity grants you the wings of an avenging angel. As a bonus action, you can expend a spell slot of 1st level or higher to cause spectral wings to appear on your back. The wings pass harmlessly through your armor and equipment and grant you a flying speed of 30 feet.",
+				"The wings last for a number of rounds equal to twice the level of the spell slot expended."
+			]
+		},
+		{
+			"name": "Divine Strike",
+			"source": "VengeanceDomain",
+			"className": "Cleric",
+			"classSource": "PHB",
+			"subclassShortName": "Vengeance",
+			"subclassSource": "VengeanceDomain",
+			"level": 8,
+			"entries": [
+				"Your attacks are empowered with divine judgment. Once on each of your turns when you hit a creature with a weapon attack, you can cause the attack to deal an extra {@damage 1d8} necrotic or radiant damage (your choice) to the target. When you reach 14th level, the extra damage increases to {@damage 2d8}."
+			]
+		},
+		{
+			"name": "At Any Cost",
+			"source": "VengeanceDomain",
+			"className": "Cleric",
+			"classSource": "PHB",
+			"subclassShortName": "Vengeance",
+			"subclassSource": "VengeanceDomain",
+			"level": 17,
+			"entries": [
+				"You refuse to perish without first destroying your adversaries. When you are reduced to 0 hit points, you can choose to immediately take one additional action, bonus action, or movement.",
+				"When you do so, you gain one level of exhaustion after that turn ends. If you are still at 0 hit points at the end of that turn, you fall unconscious as normal unless you use this feature again."
+			]
+		}
+	]
+}
